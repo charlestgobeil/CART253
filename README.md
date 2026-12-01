@@ -5,7 +5,7 @@ This website's purpose is simple and linked to the projects of CART253. First, i
 
 [Somewhere Beyond banner](./images/Portenoiretblanc1.jpg) 
 
-[The Final Project: Brush your Mind Away](./final_project/index.html)
+[The Final Project: Grading Patterns](./final_project/index.html)
 
 [Prototype 1: Landscape](./prototype_assignments/prototype1landscape/index.html)
 
